@@ -93,6 +93,8 @@ public class BatchConfig {
 
 
 
+
+    
     /* ITEM WRITERS */
     @Bean
     public RepositoryItemWriter<CustomerEntity> writer() {
@@ -101,6 +103,8 @@ public class BatchConfig {
         writer.setMethodName("save");
         return writer;
     }
+
+
 
 
     /* STEP CREATION */
@@ -113,6 +117,8 @@ public class BatchConfig {
                 .writer(writer())
                 .build();
     }
+
+
 
 
     /* JOB CREATION */
